@@ -1,0 +1,48 @@
+{
+  "cataleg": [
+    {
+      "id": "1",
+      "titol": "El Quijote",
+      "autor": "Miguel De Cervantes",
+      "prestat": false
+    },
+    {
+      "id": "2",
+      "titol": "Mortadelo y Filemon",
+      "autor": "Francisco Ibáñezá",
+      "prestat": false
+    },
+    {
+      "id": "23",
+      "titol": "Jujutsu Kaisen",
+      "autor": "Gege Akutami",
+      "prestat": false
+    },
+    {
+      "id": "33",
+      "titol": "Jujutsu Kaisen Modulo",
+      "autor": "Gege Akutami",
+      "prestat": true
+    }
+  ],
+  "lectors": [
+    {
+      "id": "1",
+      "nom": "Pablo"
+    },
+    {
+      "id": "2",
+      "nom": "Gerard"
+    },
+    {
+      "id": "3",
+      "nom": "Antonia"
+    }
+  ],
+  "prestecs": [
+    {
+      "idLector": "1",
+      "idLlibre": "33"
+    }
+  ]
+}
